@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kebijakan Toko & FAQ — UrbanVibe</title>
+  <meta name="description" content="Informasi pengiriman, pengembalian, privasi, dan pertanyaan yang sering diajukan di UrbanVibe.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <meta name="theme-color" content="#E4E5E0">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23101114'/%3E%3Ctext x='16' y='23' text-anchor='middle' font-family='Arial' font-weight='900' font-size='20' fill='%23FFD400'%3EU%3C/text%3E%3C/svg%3E">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Kebijakan Toko & FAQ — UrbanVibe">
+  <meta property="og:description" content="Informasi pengiriman, pengembalian, privasi, dan pertanyaan yang sering diajukan di UrbanVibe.">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="config.js" defer></script>
+  <script src="scripts.js" defer></script>
+  <script src="animations.js" defer></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="brand-wordmark" aria-label="Beranda UrbanVibe">UrbanVibe</a>
+
+      <nav class="hidden md:flex">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="shop.html" class="nav-link">Shop</a></li>
+          <li><a href="lookbook.html" class="nav-link">Lookbook</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="policies.html" class="nav-link">Policies</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-button" id="search-btn" aria-label="Cari produk" aria-expanded="false">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        </button>
+        <div class="search-inline" id="search-inline">
+          <input type="text" class="input" id="search-input" placeholder="Cari produk...">
+        </div>
+        <button type="button" class="icon-button" id="cart-btn" aria-label="Keranjang belanja">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4a2 2 0 000-4zm-8 2a2 2 0 110 4a2 2 0 010-4z"/></svg>
+          <span class="cart-badge" id="cart-badge">0</span>
+        </button>
+      </div>
+
+      <button type="button" class="mobile-menu-button flex md:hidden" id="mobile-menu-btn" aria-label="Buka menu" aria-expanded="false">
+        <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+      <ul class="mobile-menu" id="mobile-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="lookbook.html">Lookbook</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="policies.html">Policies</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container max-w-4xl">
+      <h1 class="text-4xl font-display font-bold mb-8">Kebijakan Toko & FAQ</h1>
+
+      <!-- Policies list -->
+      <div class="space-y-8 mb-12" id="policies-list">
+        <article class="border-b border-line pb-6">
+          <h2 class="text-2xl font-display font-bold mb-3">Kebijakan Pengiriman</h2>
+          <div class="text-muted leading-relaxed space-y-2">
+            <p>UrbanVibe menawarkan pengiriman ke seluruh dunia. Semua pesanan diproses dalam 2–3 hari kerja. Setelah dikirim, Anda akan menerima nomor pelacakan via email.</p>
+            <p><strong>Pengiriman Standar:</strong> 7–14 hari kerja.</p>
+            <p><strong>Pengiriman Ekspres:</strong> 3–5 hari kerja (tersedia saat checkout).</p>
+            <p class="text-xs font-style-italic">Catatan: Biaya cukai dan impor adalah tanggung jawab pembeli.</p>
+          </div>
+        </article>
+
+        <article class="border-b border-line pb-6">
+          <h2 class="text-2xl font-display font-bold mb-3">Pengembalian & Tukar Barang</h2>
+          <div class="text-muted leading-relaxed space-y-2">
+            <p>Kami ingin Anda menyukai pakaian UrbanVibe. Jika tidak puas, Anda dapat mengembalikan barang dalam waktu 30 hari setelah diterima.</p>
+            <p><strong>Kondisi:</strong> Barang harus belum dipakai, belum dicuci, dan dalam kemasan asli dengan tag masih terpasang.</p>
+            <p><strong>Proses:</strong> Hubungi kami melalui formulir kontak untuk memulai pengembalian.</p>
+            <p><strong>Tukaran:</strong> Kami menawarkan tukaran gratis untuk pertukaran ukuran jika stok tersedia.</p>
+            <p class="text-xs font-style-italic">Barang penjualan akhir (clearance) tidak dapat dikembalikan.</p>
+          </div>
+        </article>
+
+        <article class="border-b border-line pb-6">
+          <h2 class="text-2xl font-display font-bold mb-3">Kebijakan Privasi</h2>
+          <div class="text-muted leading-relaxed space-y-2">
+            <p>Privasi Anda adalah prioritas. UrbanVibe hanya mengumpulkan informasi yang diperlukan untuk memproses pesanan Anda dan meningkatkan pengalaman berbelanja (misalnya email, alamat pengiriman).</p>
+            <p>Kami tidak menjual atau membagikan data pribadi Anda kepada pihak ketiga, kecuali penyedia layanan esensial seperti pemroses pembayaran dan pengiriman.</p>
+          </div>
+        </article>
+      </div>
+
+      <!-- FAQ section -->
+      <div>
+        <h2 class="text-3xl font-display font-bold mb-6">Pertanyaan Umum (FAQ)</h2>
+        <div class="space-y-4" id="faq-list">
+          <details class="border border-line rounded-sm p-4 bg-surface">
+            <summary class="font-semibold cursor-pointer text-ink">Bagaimana saya melacak pesanan saya?</summary>
+            <p class="mt-2 text-sm text-muted">Setelah pesanan dikirim, kami akan mengirimkan tautan pelacakan via email. Anda juga dapat melacaknya langsung di situs web mitra pengiriman kami.</p>
+          </details>
+          <details class="border border-line rounded-sm p-4 bg-surface">
+            <summary class="font-semibold cursor-pointer text-ink">Apakah barang yang habis akan di-restock?</summary>
+            <p class="mt-2 text-sm text-muted">Kami merilis limited drop. Sementara beberapa core essentials di-restock secara teratur, banyak potongan adalah satu kali produksi. Ikuti media sosial kami untuk pengumuman restock.</p>
+          </details>
+          <details class="border border-line rounded-sm p-4 bg-surface">
+            <summary class="font-semibold cursor-pointer text-ink">Bagaimana ukuran pakaian ini?</summary>
+            <p class="mt-2 text-sm text-muted">Pakaian kami dirancang dengan fit modern, sedikit oversized. Silakan lihat Panduan Ukuran untuk ukuran yang tepat agar mendapatkan pasangan yang sempurna.</p>
+          </details>
+          <details class="border border-line rounded-sm p-4 bg-surface">
+            <summary class="font-semibold cursor-pointer text-ink">Apakah Anda memberikan pengiriman internasional?</summary>
+            <p class="mt-2 text-sm text-muted">Ya, kami mengirim ke sebagian besar negara di seluruh dunia. Biaya pengiriman dan waktu pengiriman bervariasi menurut lokasi dan akan dihitung saat checkout.</p>
+          </details>
+          <details class="border border-line rounded-sm p-4 bg-surface">
+            <summary class="font-semibold cursor-pointer text-ink">Apakah bahan Anda ramah lingkungan?</summary>
+            <p class="mt-2 text-sm text-muted">Kami terus bekerja untuk memperbaiki jejak karbon kami. Kami memprioritaskan serat alami dan campuran daur ulang di mana mungkin serta bertujuan untuk proses manufaktur yang etis.</p>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-wordmark">UrbanVibe</a>
+          <p class="footer-tagline">Define Your Edge. Premium streetwear essentials untuk kreator modern.</p>
+        </div>
+        <div>
+          <h3 class="text-sm font-semibold mb-4">Toko</h3>
+          <ul class="footer-links-list">
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="lookbook.html">Lookbook</a></li>
+            <li><a href="about.html">Tentang Kami</a></li>
+            <li><a href="policies.html">Kebijakan</a></li>
+            <li><a href="contact.html">Kontak</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="text-sm font-semibold mb-4">Info</h3>
+          <ul class="footer-links-list">
+            <li><a href="mailto:hello@urbanvibe.example">hello@urbanvibe.example</a></li>
+            <li><a href="https://wa.me/6281234567890" target="_blank" rel="noopener">WhatsApp</a></li>
+            <li><a href="https://www.etsy.com/shop/urbanvibe" target="_blank" rel="noopener">Etsy Shop</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; <span id="footer-year"></span> UrbanVibe. Hak cipta dilindungi.</div>
+        <div class="flex gap-4">
+          <a href="#" class="text-muted hover:text-ink">Instagram</a>
+          <a href="#" class="text-muted hover:text-ink">Twitter</a>
+          <a href="#" class="text-muted hover:text-ink">TikTok</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="cart-drawer-backdrop" id="cart-drawer-backdrop"></div>
+  <div class="cart-drawer" id="cart-drawer" role="dialog" aria-modal="true" aria-label="Keranjang belanja" tabindex="-1">
+    <div class="cart-drawer-header">
+      <h2>Keranjang belanja</h2>
+      <button type="button" class="cart-drawer-close" id="cart-drawer-close" aria-label="Tutup keranjang">×</button>
+    </div>
+    <div class="cart-drawer-body" id="cart-drawer-body"></div>
+    <div id="cart-empty" class="cart-empty" style="display:none;">
+      <p>Keranjang Anda kosong.</p>
+      <button type="button" class="btn btn-secondary" onclick="UI.closeCart()">Lanjutkan belanja</button>
+    </div>
+    <div class="cart-summary" id="cart-summary" style="display:none;"></div>
+  </div>
+
+</body>
+</html>

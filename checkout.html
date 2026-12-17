@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout — UrbanVibe</title>
+  <meta name="description" content="Selesaikan pesanan Anda di UrbanVibe.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <meta name="theme-color" content="#E4E5E0">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23101114'/%3E%3Ctext x='16' y='23' text-anchor='middle' font-family='Arial' font-weight='900' font-size='20' fill='%23FFD400'%3EU%3C/text%3E%3C/svg%3E">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Checkout — UrbanVibe">
+  <meta property="og:description" content="Selesaikan pesanan Anda di UrbanVibe.">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="config.js" defer></script>
+  <script src="scripts.js" defer></script>
+  <script src="animations.js" defer></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="brand-wordmark" aria-label="Beranda UrbanVibe">UrbanVibe</a>
+
+      <nav class="hidden md:flex">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="shop.html" class="nav-link">Shop</a></li>
+          <li><a href="lookbook.html" class="nav-link">Lookbook</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="policies.html" class="nav-link">Policies</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-button" id="search-btn" aria-label="Cari produk" aria-expanded="false">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        </button>
+        <div class="search-inline" id="search-inline">
+          <input type="text" class="input" id="search-input" placeholder="Cari produk...">
+        </div>
+        <button type="button" class="icon-button" id="cart-btn" aria-label="Keranjang belanja">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4a2 2 0 000-4zm-8 2a2 2 0 110 4a2 2 0 010-4z"/></svg>
+          <span class="cart-badge" id="cart-badge">0</span>
+        </button>
+      </div>
+
+      <button type="button" class="mobile-menu-button flex md:hidden" id="mobile-menu-btn" aria-label="Buka menu" aria-expanded="false">
+        <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+      <ul class="mobile-menu" id="mobile-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="lookbook.html">Lookbook</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="policies.html">Policies</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <h1 class="text-3xl font-display font-bold mb-8">Checkout</h1>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+        <!-- Form -->
+        <div class="space-y-6">
+          <form id="checkout-form" novalidate>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="label" for="checkout-name">Nama lengkap</label>
+                <input type="text" id="checkout-name" name="name" required class="input" placeholder="Nama Anda">
+              </div>
+              <div>
+                <label class="label" for="checkout-email">Email</label>
+                <input type="email" id="checkout-email" name="email" required class="input" placeholder="email@example.com">
+              </div>
+            </div>
+            <div>
+              <label class="label" for="checkout-phone">Telepon</label>
+              <input type="tel" id="checkout-phone" name="phone" required class="input" placeholder="+62 812 xxx xxxx">
+            </div>
+            <div>
+              <label class="label" for="checkout-address">Alamat pengiriman</label>
+              <textarea id="checkout-address" name="address" required class="input" rows="3" placeholder="Jl. ..., RT/RW, Kelurahan, Kecamatan, Kota, Provinsi, Kode pos"></textarea>
+            </div>
+            <div>
+              <label class="label" for="checkout-payment">Metode pembayaran</label>
+              <select id="checkout-payment" name="payment" class="input">
+                <option value="transfer">Transfer bank</option>
+                <option value="ewallet">Dompet digital</option>
+                <option value="cod">Bayar saat diterima (COD)</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block" id="checkout-submit">Bayar sekarang</button>
+          </form>
+        </div>
+
+        <!-- Order summary -->
+        <div class="space-y-4">
+          <h2 class="text-xl font-display font-semibold">Ringkasan pesanan</h2>
+          <div id="checkout-summary" class="border border-line rounded-sm p-4 bg-surface space-y-3">
+            <!-- rendered by scripts.js -->
+          </div>
+          <div class="text-sm text-muted">
+            Total akan ditampilkan setelah metode pembayaran dipilih. Biaya pengiriman dihitung berdasarkan alamat.
+          </div>
+          <div class="flex gap-3">
+            <a href="cart.html" class="btn btn-secondary flex-1">Kembali ke keranjang</a>
+            <a href="https://wa.me/6281234567890?text=Halo%20UrbanVibe,%20saya%20mau%20konfirmasi%20pesanan." target="_blank" rel="noopener" class="btn btn-accent flex-1">Chat WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-wordmark">UrbanVibe</a>
+          <p class="footer-tagline">Define Your Edge. Premium streetwear essentials untuk kreator modern.</p>
+        </div>
+        <div>
+          <h3 class="text-sm font-semibold mb-4">Toko</h3>
+          <ul class="footer-links-list">
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="lookbook.html">Lookbook</a></li>
+            <li><a href="about.html">Tentang Kami</a></li>
+            <li><a href="policies.html">Kebijakan</a></li>
+            <li><a href="contact.html">Kontak</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="text-sm font-semibold mb-4">Info</h3>
+          <ul class="footer-links-list">
+            <li><a href="mailto:hello@urbanvibe.example">hello@urbanvibe.example</a></li>
+            <li><a href="https://wa.me/6281234567890" target="_blank" rel="noopener">WhatsApp</a></li>
+            <li><a href="https://www.etsy.com/shop/urbanvibe" target="_blank" rel="noopener">Etsy Shop</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; <span id="footer-year"></span> UrbanVibe. Hak cipta dilindungi.</div>
+        <div class="flex gap-4">
+          <a href="#" class="text-muted hover:text-ink">Instagram</a>
+          <a href="#" class="text-muted hover:text-ink">Twitter</a>
+          <a href="#" class="text-muted hover:text-ink">TikTok</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="cart-drawer-backdrop" id="cart-drawer-backdrop"></div>
+  <div class="cart-drawer" id="cart-drawer" role="dialog" aria-modal="true" aria-label="Keranjang belanja" tabindex="-1">
+    <div class="cart-drawer-header">
+      <h2>Keranjang belanja</h2>
+      <button type="button" class="cart-drawer-close" id="cart-drawer-close" aria-label="Tutup keranjang">×</button>
+    </div>
+    <div class="cart-drawer-body" id="cart-drawer-body"></div>
+    <div id="cart-empty" class="cart-empty" style="display:none;">
+      <p>Keranjang Anda kosong.</p>
+      <button type="button" class="btn btn-secondary" onclick="UI.closeCart()">Lanjutkan belanja</button>
+    </div>
+    <div class="cart-summary" id="cart-summary" style="display:none;"></div>
+  </div>
+
+</body>
+</html>
